@@ -1,0 +1,388 @@
+// !$*UTF8*$!
+{
+	archiveVersion = 1;
+	classes = {
+	};
+	objectVersion = 70;
+	objects = {
+
+/* Begin PBXBuildFile section */
+		BC0100000000000000000001 /* BlackjackDisplayCoachApp.swift in Sources */ = {isa = PBXBuildFile; fileRef = BC0200000000000000000001 /* BlackjackDisplayCoachApp.swift */; };
+		BC0100000000000000000002 /* CoachViewModel.swift in Sources */ = {isa = PBXBuildFile; fileRef = BC0200000000000000000002 /* CoachViewModel.swift */; };
+		BC0100000000000000000003 /* CardModels.swift in Sources */ = {isa = PBXBuildFile; fileRef = BC0200000000000000000003 /* CardModels.swift */; };
+		BC0100000000000000000004 /* BlackjackStrategy.swift in Sources */ = {isa = PBXBuildFile; fileRef = BC0200000000000000000004 /* BlackjackStrategy.swift */; };
+		BC0100000000000000000005 /* APIConfiguration.swift in Sources */ = {isa = PBXBuildFile; fileRef = BC0200000000000000000005 /* APIConfiguration.swift */; };
+		BC0100000000000000000006 /* RecognitionClient.swift in Sources */ = {isa = PBXBuildFile; fileRef = BC0200000000000000000006 /* RecognitionClient.swift */; };
+		BC0100000000000000000007 /* BlackjackGlassesViews.swift in Sources */ = {isa = PBXBuildFile; fileRef = BC0200000000000000000007 /* BlackjackGlassesViews.swift */; };
+		BC0100000000000000000008 /* CoachView.swift in Sources */ = {isa = PBXBuildFile; fileRef = BC0200000000000000000008 /* CoachView.swift */; };
+		BC0100000000000000000009 /* Assets.xcassets in Resources */ = {isa = PBXBuildFile; fileRef = BC0200000000000000000009 /* Assets.xcassets */; };
+		BC0100000000000000000010 /* MWDATCore in Frameworks */ = {isa = PBXBuildFile; productRef = BC0A00000000000000000001 /* MWDATCore */; };
+		BC0100000000000000000011 /* MWDATCamera in Frameworks */ = {isa = PBXBuildFile; productRef = BC0A00000000000000000002 /* MWDATCamera */; };
+		BC0100000000000000000012 /* MWDATDisplay in Frameworks */ = {isa = PBXBuildFile; productRef = BC0A00000000000000000003 /* MWDATDisplay */; };
+/* End PBXBuildFile section */
+
+/* Begin PBXCopyFilesBuildPhase section */
+		BC0500000000000000000004 /* Embed Frameworks */ = {
+			isa = PBXCopyFilesBuildPhase;
+			buildActionMask = 2147483647;
+			dstPath = "";
+			dstSubfolderSpec = 10;
+			files = (
+			);
+			name = "Embed Frameworks";
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXCopyFilesBuildPhase section */
+
+/* Begin PBXFileReference section */
+		BC0200000000000000000000 /* BlackjackDisplayCoach.app */ = {isa = PBXFileReference; explicitFileType = wrapper.application; includeInIndex = 0; path = BlackjackDisplayCoach.app; sourceTree = BUILT_PRODUCTS_DIR; };
+		BC0200000000000000000001 /* BlackjackDisplayCoachApp.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = BlackjackDisplayCoachApp.swift; sourceTree = "<group>"; };
+		BC0200000000000000000002 /* CoachViewModel.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = CoachViewModel.swift; sourceTree = "<group>"; };
+		BC0200000000000000000003 /* CardModels.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = CardModels.swift; sourceTree = "<group>"; };
+		BC0200000000000000000004 /* BlackjackStrategy.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = BlackjackStrategy.swift; sourceTree = "<group>"; };
+		BC0200000000000000000005 /* APIConfiguration.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = APIConfiguration.swift; sourceTree = "<group>"; };
+		BC0200000000000000000006 /* RecognitionClient.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = RecognitionClient.swift; sourceTree = "<group>"; };
+		BC0200000000000000000007 /* BlackjackGlassesViews.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = BlackjackGlassesViews.swift; sourceTree = "<group>"; };
+		BC0200000000000000000008 /* CoachView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = CoachView.swift; sourceTree = "<group>"; };
+		BC0200000000000000000009 /* Assets.xcassets */ = {isa = PBXFileReference; lastKnownFileType = folder.assetcatalog; path = Assets.xcassets; sourceTree = "<group>"; };
+		BC0200000000000000000010 /* BlackjackDisplayCoach.entitlements */ = {isa = PBXFileReference; lastKnownFileType = text.plist.entitlements; path = BlackjackDisplayCoach.entitlements; sourceTree = "<group>"; };
+		BC0200000000000000000011 /* Info.plist */ = {isa = PBXFileReference; lastKnownFileType = text.plist.xml; path = Info.plist; sourceTree = "<group>"; };
+/* End PBXFileReference section */
+
+/* Begin PBXFrameworksBuildPhase section */
+		BC0500000000000000000002 /* Frameworks */ = {
+			isa = PBXFrameworksBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				BC0100000000000000000010 /* MWDATCore in Frameworks */,
+				BC0100000000000000000011 /* MWDATCamera in Frameworks */,
+				BC0100000000000000000012 /* MWDATDisplay in Frameworks */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXFrameworksBuildPhase section */
+
+/* Begin PBXGroup section */
+		BC0300000000000000000001 = {
+			isa = PBXGroup;
+			children = (
+				BC0300000000000000000003 /* BlackjackDisplayCoach */,
+				BC0300000000000000000002 /* Products */,
+			);
+			sourceTree = "<group>";
+		};
+		BC0300000000000000000002 /* Products */ = {
+			isa = PBXGroup;
+			children = (
+				BC0200000000000000000000 /* BlackjackDisplayCoach.app */,
+			);
+			name = Products;
+			sourceTree = "<group>";
+		};
+		BC0300000000000000000003 /* BlackjackDisplayCoach */ = {
+			isa = PBXGroup;
+			children = (
+				BC0300000000000000000004 /* Core */,
+				BC0300000000000000000005 /* Display */,
+				BC0300000000000000000006 /* Views */,
+				BC0200000000000000000002 /* CoachViewModel.swift */,
+				BC0200000000000000000001 /* BlackjackDisplayCoachApp.swift */,
+				BC0200000000000000000009 /* Assets.xcassets */,
+				BC0200000000000000000010 /* BlackjackDisplayCoach.entitlements */,
+				BC0200000000000000000011 /* Info.plist */,
+			);
+			path = BlackjackDisplayCoach;
+			sourceTree = "<group>";
+		};
+		BC0300000000000000000004 /* Core */ = {
+			isa = PBXGroup;
+			children = (
+				BC0200000000000000000003 /* CardModels.swift */,
+				BC0200000000000000000004 /* BlackjackStrategy.swift */,
+				BC0200000000000000000005 /* APIConfiguration.swift */,
+				BC0200000000000000000006 /* RecognitionClient.swift */,
+			);
+			path = Core;
+			sourceTree = "<group>";
+		};
+		BC0300000000000000000005 /* Display */ = {
+			isa = PBXGroup;
+			children = (
+				BC0200000000000000000007 /* BlackjackGlassesViews.swift */,
+			);
+			path = Display;
+			sourceTree = "<group>";
+		};
+		BC0300000000000000000006 /* Views */ = {
+			isa = PBXGroup;
+			children = (
+				BC0200000000000000000008 /* CoachView.swift */,
+			);
+			path = Views;
+			sourceTree = "<group>";
+		};
+/* End PBXGroup section */
+
+/* Begin PBXNativeTarget section */
+		BC0400000000000000000001 /* BlackjackDisplayCoach */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = BC0700000000000000000001 /* Build configuration list for PBXNativeTarget "BlackjackDisplayCoach" */;
+			buildPhases = (
+				BC0500000000000000000001 /* Sources */,
+				BC0500000000000000000002 /* Frameworks */,
+				BC0500000000000000000003 /* Resources */,
+				BC0500000000000000000004 /* Embed Frameworks */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+			);
+			name = BlackjackDisplayCoach;
+			packageProductDependencies = (
+				BC0A00000000000000000001 /* MWDATCore */,
+				BC0A00000000000000000002 /* MWDATCamera */,
+				BC0A00000000000000000003 /* MWDATDisplay */,
+			);
+			productName = BlackjackDisplayCoach;
+			productReference = BC0200000000000000000000 /* BlackjackDisplayCoach.app */;
+			productType = "com.apple.product-type.application";
+		};
+/* End PBXNativeTarget section */
+
+/* Begin PBXProject section */
+		BC0800000000000000000001 /* Project object */ = {
+			isa = PBXProject;
+			attributes = {
+				LastSwiftUpdateCheck = 1640;
+				LastUpgradeCheck = 1640;
+				TargetAttributes = {
+					BC0400000000000000000001 = {
+						CreatedOnToolsVersion = 16.4;
+					};
+				};
+			};
+			buildConfigurationList = BC0700000000000000000002 /* Build configuration list for PBXProject "BlackjackDisplayCoach" */;
+			compatibilityVersion = "Xcode 9.3";
+			developmentRegion = en;
+			hasScannedForEncodings = 0;
+			knownRegions = (
+				en,
+				Base,
+			);
+			mainGroup = BC0300000000000000000001;
+			packageReferences = (
+				BC0900000000000000000001 /* XCRemoteSwiftPackageReference "meta-wearables-dat-ios" */,
+			);
+			productRefGroup = BC0300000000000000000002 /* Products */;
+			projectDirPath = "";
+			projectRoot = "";
+			targets = (
+				BC0400000000000000000001 /* BlackjackDisplayCoach */,
+			);
+		};
+/* End PBXProject section */
+
+/* Begin PBXResourcesBuildPhase section */
+		BC0500000000000000000003 /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				BC0100000000000000000009 /* Assets.xcassets in Resources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXResourcesBuildPhase section */
+
+/* Begin PBXSourcesBuildPhase section */
+		BC0500000000000000000001 /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				BC0100000000000000000001 /* BlackjackDisplayCoachApp.swift in Sources */,
+				BC0100000000000000000002 /* CoachViewModel.swift in Sources */,
+				BC0100000000000000000003 /* CardModels.swift in Sources */,
+				BC0100000000000000000004 /* BlackjackStrategy.swift in Sources */,
+				BC0100000000000000000005 /* APIConfiguration.swift in Sources */,
+				BC0100000000000000000006 /* RecognitionClient.swift in Sources */,
+				BC0100000000000000000007 /* BlackjackGlassesViews.swift in Sources */,
+				BC0100000000000000000008 /* CoachView.swift in Sources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXSourcesBuildPhase section */
+
+/* Begin XCBuildConfiguration section */
+		BC0600000000000000000001 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_GLOBAL_ACCENT_COLOR_NAME = AccentColor;
+				BLACKJACK_API_TOKEN = "change-me";
+				BLACKJACK_API_URL = "http://127.0.0.1:8787";
+				CLIENT_TOKEN = 0;
+				CODE_SIGN_ENTITLEMENTS = BlackjackDisplayCoach/BlackjackDisplayCoach.entitlements;
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				DEVELOPMENT_TEAM = "";
+				ENABLE_PREVIEWS = YES;
+				GENERATE_INFOPLIST_FILE = NO;
+				INFOPLIST_FILE = BlackjackDisplayCoach/Info.plist;
+				IPHONEOS_DEPLOYMENT_TARGET = 17.0;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+				);
+				MARKETING_VERSION = 0.1.0;
+				META_APP_ID = 0;
+				PRODUCT_BUNDLE_IDENTIFIER = com.example.BlackjackDisplayCoach;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SUPPORTED_PLATFORMS = "iphoneos iphonesimulator";
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = 1;
+			};
+			name = Debug;
+		};
+		BC0600000000000000000002 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_GLOBAL_ACCENT_COLOR_NAME = AccentColor;
+				BLACKJACK_API_TOKEN = "";
+				BLACKJACK_API_URL = "https://example.invalid";
+				CLIENT_TOKEN = 0;
+				CODE_SIGN_ENTITLEMENTS = BlackjackDisplayCoach/BlackjackDisplayCoach.entitlements;
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				DEVELOPMENT_TEAM = "";
+				ENABLE_PREVIEWS = YES;
+				GENERATE_INFOPLIST_FILE = NO;
+				INFOPLIST_FILE = BlackjackDisplayCoach/Info.plist;
+				IPHONEOS_DEPLOYMENT_TARGET = 17.0;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+				);
+				MARKETING_VERSION = 0.1.0;
+				META_APP_ID = 0;
+				PRODUCT_BUNDLE_IDENTIFIER = com.example.BlackjackDisplayCoach;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SUPPORTED_PLATFORMS = "iphoneos iphonesimulator";
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = 1;
+			};
+			name = Release;
+		};
+		BC0600000000000000000003 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				CLANG_WARN_BOOL_CONVERSION = YES;
+				CLANG_WARN_COMMA = YES;
+				CLANG_WARN_CONSTANT_CONVERSION = YES;
+				CLANG_WARN_DOCUMENTATION_COMMENTS = YES;
+				CLANG_WARN_EMPTY_BODY = YES;
+				CLANG_WARN_ENUM_CONVERSION = YES;
+				CLANG_WARN_INFINITE_RECURSION = YES;
+				CLANG_WARN_INT_CONVERSION = YES;
+				CLANG_WARN_UNREACHABLE_CODE = YES;
+				COPY_PHASE_STRIP = NO;
+				DEBUG_INFORMATION_FORMAT = dwarf;
+				ENABLE_STRICT_OBJC_MSGSEND = YES;
+				ENABLE_TESTABILITY = YES;
+				GCC_C_LANGUAGE_STANDARD = gnu11;
+				GCC_OPTIMIZATION_LEVEL = 0;
+				GCC_PREPROCESSOR_DEFINITIONS = (
+					"DEBUG=1",
+					"$(inherited)",
+				);
+				IPHONEOS_DEPLOYMENT_TARGET = 17.0;
+				MTL_ENABLE_DEBUG_INFO = INCLUDE_SOURCE;
+				ONLY_ACTIVE_ARCH = YES;
+				SDKROOT = iphoneos;
+				SWIFT_ACTIVE_COMPILATION_CONDITIONS = DEBUG;
+				SWIFT_OPTIMIZATION_LEVEL = "-Onone";
+			};
+			name = Debug;
+		};
+		BC0600000000000000000004 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				CLANG_WARN_BOOL_CONVERSION = YES;
+				CLANG_WARN_COMMA = YES;
+				CLANG_WARN_CONSTANT_CONVERSION = YES;
+				CLANG_WARN_DOCUMENTATION_COMMENTS = YES;
+				CLANG_WARN_EMPTY_BODY = YES;
+				CLANG_WARN_ENUM_CONVERSION = YES;
+				CLANG_WARN_INFINITE_RECURSION = YES;
+				CLANG_WARN_INT_CONVERSION = YES;
+				CLANG_WARN_UNREACHABLE_CODE = YES;
+				DEBUG_INFORMATION_FORMAT = "dwarf-with-dsym";
+				ENABLE_NS_ASSERTIONS = NO;
+				ENABLE_STRICT_OBJC_MSGSEND = YES;
+				GCC_C_LANGUAGE_STANDARD = gnu11;
+				IPHONEOS_DEPLOYMENT_TARGET = 17.0;
+				MTL_ENABLE_DEBUG_INFO = NO;
+				SDKROOT = iphoneos;
+				SWIFT_COMPILATION_MODE = wholemodule;
+				SWIFT_OPTIMIZATION_LEVEL = "-O";
+				VALIDATE_PRODUCT = YES;
+			};
+			name = Release;
+		};
+/* End XCBuildConfiguration section */
+
+/* Begin XCConfigurationList section */
+		BC0700000000000000000001 /* Build configuration list for PBXNativeTarget "BlackjackDisplayCoach" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				BC0600000000000000000001 /* Debug */,
+				BC0600000000000000000002 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+		BC0700000000000000000002 /* Build configuration list for PBXProject "BlackjackDisplayCoach" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				BC0600000000000000000003 /* Debug */,
+				BC0600000000000000000004 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+/* End XCConfigurationList section */
+
+/* Begin XCRemoteSwiftPackageReference section */
+		BC0900000000000000000001 /* XCRemoteSwiftPackageReference "meta-wearables-dat-ios" */ = {
+			isa = XCRemoteSwiftPackageReference;
+			repositoryURL = "https://github.com/facebook/meta-wearables-dat-ios";
+			requirement = {
+				kind = exactVersion;
+				version = 0.8.0;
+			};
+		};
+/* End XCRemoteSwiftPackageReference section */
+
+/* Begin XCSwiftPackageProductDependency section */
+		BC0A00000000000000000001 /* MWDATCore */ = {
+			isa = XCSwiftPackageProductDependency;
+			package = BC0900000000000000000001 /* XCRemoteSwiftPackageReference "meta-wearables-dat-ios" */;
+			productName = MWDATCore;
+		};
+		BC0A00000000000000000002 /* MWDATCamera */ = {
+			isa = XCSwiftPackageProductDependency;
+			package = BC0900000000000000000001 /* XCRemoteSwiftPackageReference "meta-wearables-dat-ios" */;
+			productName = MWDATCamera;
+		};
+		BC0A00000000000000000003 /* MWDATDisplay */ = {
+			isa = XCSwiftPackageProductDependency;
+			package = BC0900000000000000000001 /* XCRemoteSwiftPackageReference "meta-wearables-dat-ios" */;
+			productName = MWDATDisplay;
+		};
+/* End XCSwiftPackageProductDependency section */
+	};
+	rootObject = BC0800000000000000000001 /* Project object */;
+}

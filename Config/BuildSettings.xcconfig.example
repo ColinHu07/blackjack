@@ -1,0 +1,8 @@
+// Copy values into the BlackjackDisplayCoach target's Build Settings.
+// Use HTTPS for a physical iPhone. localhost only works in Simulator.
+BLACKJACK_API_URL = https://your-private-server.example.com
+BLACKJACK_API_TOKEN = replace-with-the-server-shared-token
+
+// Developer Mode values. Replace for a Meta release channel.
+META_APP_ID = 0
+CLIENT_TOKEN = 0
